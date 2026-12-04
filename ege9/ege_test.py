@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Последовательный режим тренажёра словарных слов ЕГЭ."""
 
-from ege_vocab import select_questions
+from ege_random import select_questions
 
 
 def main() -> None:
